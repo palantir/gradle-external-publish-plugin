@@ -30,7 +30,7 @@ com.netflix.nebula:gradle-info-plugin:17.1.1 (2 constraints: e817a372)
 
 com.netflix.nebula:nebula-gradle-interop:3.1.0 (1 constraints: e60f3d97)
 
-com.netflix.nebula:nebula-publishing-plugin:24.0.0 (1 constraints: 3805413b)
+com.netflix.nebula:nebula-publishing-plugin:24.1.0 (1 constraints: 3905443b)
 
 com.palantir.gradle.gitversion:gradle-git-version:5.2.0 (1 constraints: 09050a36)
 
